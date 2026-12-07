@@ -1,21 +1,21 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
-argentina_primera_division_2026,Leandro Rey Hilfer,Argentina,80,406,17,5.08,0.21,1.93,25.6,198,994,26
-argentina_primera_division_2026,Nazareno Arasa,Argentina,79,403,27,5.1,0.34,1.8,23.3,193,974,38
+argentina_primera_division_2026,Leandro Rey Hilfer,Argentina,81,412,17,5.09,0.21,1.93,25.6,199,995,26
+argentina_primera_division_2026,Nazareno Arasa,Argentina,80,408,27,5.1,0.34,1.82,23.3,193,974,38
 argentina_primera_division_2026,Dario Herrera,Argentina,77,444,29,5.77,0.38,2.16,25.4,487,2645,105
+argentina_primera_division_2026,Andres Merlos,Argentina,75,353,31,4.71,0.41,2.05,21.7,330,1456,70
 argentina_primera_division_2026,Sebastian Zunino,Argentina,75,355,26,4.73,0.35,2.08,23.9,127,595,37
-argentina_primera_division_2026,Andres Merlos,Argentina,74,348,31,4.7,0.42,2.05,21.7,330,1456,70
 argentina_primera_division_2026,Yael Falcon Perez,Argentina,74,439,26,5.93,0.35,2.41,25.6,229,1246,36
-argentina_primera_division_2026,Luis Lobo Medina,Argentina,72,393,20,5.46,0.28,2.0,23.3,112,616,20
-argentina_primera_division_2026,Carlos Andres Gariano,Argentina,68,322,24,4.74,0.35,2.15,24.3,111,483,24
-argentina_primera_division_2026,Nicolas Ramirez,Argentina,68,438,28,6.44,0.41,1.91,25.4,153,953,41
-argentina_primera_division_2026,Pablo Echavarria,Argentina,68,289,14,4.25,0.21,2.19,22.2,244,1095,32
-argentina_primera_division_2026,Hernan Mastrangelo,Argentina,63,292,14,4.63,0.22,1.87,26.6,218,1074,30
+argentina_primera_division_2026,Luis Lobo Medina,Argentina,73,402,23,5.51,0.32,1.99,23.3,112,616,20
+argentina_primera_division_2026,Carlos Andres Gariano,Argentina,69,326,24,4.72,0.35,2.2,24.3,111,483,24
+argentina_primera_division_2026,Nicolas Ramirez,Argentina,69,446,29,6.46,0.42,1.9,25.4,153,953,41
+argentina_primera_division_2026,Pablo Echavarria,Argentina,69,294,14,4.26,0.2,2.19,22.2,244,1095,32
+argentina_primera_division_2026,Hernan Mastrangelo,Argentina,65,301,14,4.63,0.22,1.97,26.5,218,1074,30
 argentina_primera_division_2026,Pablo Dovalo,Argentina,63,245,24,3.89,0.38,2.29,25.9,157,672,38
-argentina_primera_division_2026,Facundo Raul Tello Figueroa,Argentina,60,337,14,5.62,0.23,1.87,26.5,365,1954,79
-argentina_primera_division_2026,Sebastian Nicolas Martinez,Argentina,56,340,18,6.07,0.32,2.18,24.9,75,451,13
-argentina_primera_division_2026,Fernando Echenique,Argentina,52,275,25,5.29,0.48,1.73,27.0,304,1413,39
-argentina_primera_division_2026,Nicolas Lamolina,Argentina,43,212,14,4.93,0.33,2.16,21.9,214,1189,46
-argentina_primera_division_2026,Fernando Espinoza,Argentina,41,200,16,4.88,0.39,2.12,19.7,271,1439,53
+argentina_primera_division_2026,Facundo Raul Tello Figueroa,Argentina,62,351,15,5.66,0.24,1.85,26.3,365,1955,79
+argentina_primera_division_2026,Sebastian Nicolas Martinez,Argentina,57,349,18,6.12,0.32,2.18,24.9,75,451,13
+argentina_primera_division_2026,Fernando Echenique,Argentina,53,277,25,5.23,0.47,1.72,27.0,304,1413,39
+argentina_primera_division_2026,Nicolas Lamolina,Argentina,44,217,14,4.93,0.32,2.16,21.9,214,1189,46
+argentina_primera_division_2026,Fernando Espinoza,Argentina,42,205,16,4.88,0.38,2.1,19.7,271,1439,53
 argentina_primera_division_2026,Ariel Penel,Argentina,36,147,5,4.08,0.14,1.83,23.9,216,953,31
 argentina_primera_division_2026,Jorge Balino,Argentina,35,138,5,3.94,0.14,2.29,28.3,261,1280,38
 argentina_primera_division_2026,Juan Pafundi,Argentina,24,106,3,4.42,0.12,1.38,26.6,24,107,2
@@ -26,7 +26,7 @@ argentina_primera_division_2026,Silvio Trucco,Argentina,17,98,0,5.76,0.0,2.0,,30
 argentina_primera_division_2026,Felipe Viola,Argentina,14,68,6,4.86,0.43,2.43,25.5,14,68,5
 argentina_primera_division_2026,Alvaro Caranza,Argentina,10,44,2,4.4,0.2,3.0,24.3,11,52,1
 argentina_primera_division_2026,Brian Ferreyra,Argentina,9,25,2,2.78,0.22,2.22,20.6,9,27,0
-argentina_primera_division_2026,Fernando Rapallini,Argentina,8,43,3,5.38,0.38,2.5,,345,1861,88
+argentina_primera_division_2026,Fernando Rapallini,Argentina,9,52,3,5.78,0.33,2.22,,345,1861,88
 argentina_primera_division_2026,Juan Pablo Loustau,Argentina,5,25,3,5.0,0.6,1.8,27.8,5,27,1
 argentina_primera_division_2026,Maximiliano Macheroni,Argentina,3,16,1,5.33,0.33,2.33,24.7,5,26,0
 argentina_primera_division_2026,Pablo Gimenez,Argentina,3,15,0,5.0,0.0,2.33,32.0,9,44,0
