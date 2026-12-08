@@ -1,40 +1,40 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
-mls_2026,Rubiel Vazquez,USA,66,251,9,3.8,0.14,3.33,23.4,194,699,22
-mls_2026,Allen Chapman,USA,65,217,9,3.34,0.14,3.14,20.1,303,1095,41
-mls_2026,Rosendo Mendoza,USA,65,308,16,4.74,0.25,3.22,26.8,152,702,15
-mls_2026,Drew Fischer,Canada,61,246,8,4.03,0.13,3.1,25.2,270,941,30
-mls_2026,Guido Gonzales Jr,USA,60,275,14,4.58,0.23,2.9,24.1,157,729,22
-mls_2026,Filip Dujic,Canada,59,230,14,3.9,0.24,3.27,25.7,104,414,15
+mls_2026,Rubiel Vazquez,USA,67,254,9,3.79,0.13,3.28,23.4,195,705,22
+mls_2026,Allen Chapman,USA,66,218,9,3.3,0.14,3.14,20.1,304,1096,41
+mls_2026,Rosendo Mendoza,USA,66,311,16,4.71,0.24,3.21,26.8,152,702,15
+mls_2026,Drew Fischer,Canada,62,247,8,3.98,0.13,3.1,25.2,270,941,30
+mls_2026,Filip Dujic,Canada,61,239,15,3.92,0.25,3.33,25.7,104,414,15
+mls_2026,Guido Gonzales Jr,USA,61,277,14,4.54,0.23,2.85,24.1,157,729,22
+mls_2026,Victor Rivas,USA,61,290,16,4.75,0.26,3.2,23.2,161,752,17
+mls_2026,Sergiy Boyko,Ukraine,60,238,16,3.97,0.27,3.72,22.1,221,996,34
 mls_2026,Jon Freemon,USA,59,273,10,4.63,0.17,3.12,24.7,126,568,8
-mls_2026,Victor Rivas,USA,59,277,16,4.69,0.27,3.15,23.2,161,752,17
-mls_2026,Sergiy Boyko,Ukraine,58,231,14,3.98,0.24,3.79,22.1,221,996,34
 mls_2026,Pierre-Luc Lauziere,USA,55,210,3,3.82,0.05,3.07,23.9,121,436,6
 mls_2026,Alexis Da Silva,USA,53,236,5,4.45,0.09,3.02,25.8,62,267,3
-mls_2026,Chris Penso,USA,50,237,10,4.74,0.2,2.9,22.5,246,1092,37
-mls_2026,Joseph Dickerson,USA,50,219,9,4.38,0.18,3.48,25.7,186,823,29
-mls_2026,Marcos de Oliveira,USA,48,163,0,3.4,0.0,2.94,25.1,156,580,7
-mls_2026,Jair Antonio Maruffo,USA,44,121,5,2.75,0.11,3.07,21.4,139,405,6
-mls_2026,Armando Villarrea,USA,43,185,5,4.3,0.12,3.05,23.3,272,1019,20
+mls_2026,Chris Penso,USA,52,247,10,4.75,0.19,2.9,22.5,246,1092,37
+mls_2026,Joseph Dickerson,USA,51,228,9,4.47,0.18,3.47,25.7,186,823,29
+mls_2026,Marcos de Oliveira,USA,49,165,0,3.37,0.0,2.96,25.1,156,580,7
+mls_2026,Jair Antonio Maruffo,USA,46,125,5,2.72,0.11,3.02,21.4,139,405,6
+mls_2026,Armando Villarrea,USA,44,186,5,4.23,0.11,3.07,23.3,272,1019,20
 mls_2026,Fotis Bazakos,USA,41,174,4,4.24,0.1,3.22,24.5,181,729,16
 mls_2026,Tori Penso,USA,41,163,5,3.98,0.12,2.88,21.0,106,396,4
-mls_2026,Malik Badawi,USA,38,165,6,4.34,0.16,3.13,23.2,57,244,1
-mls_2026,Tim Ford,USA,37,148,11,4.0,0.3,3.46,22.4,114,432,20
-mls_2026,Lorenzo Hernandez,USA,34,143,6,4.21,0.18,3.12,23.0,39,169,7
+mls_2026,Malik Badawi,USA,39,169,6,4.33,0.15,3.1,23.2,57,244,1
+mls_2026,Tim Ford,USA,39,154,11,3.95,0.28,3.33,22.4,114,432,20
+mls_2026,Lorenzo Hernandez,USA,34,143,6,4.21,0.18,3.12,22.9,39,169,7
+mls_2026,Lukasz Szpala,USA,34,110,5,3.24,0.15,3.5,23.7,111,471,16
 mls_2026,Ricardo Montero,Costa Rica,34,148,8,4.35,0.24,3.15,24.6,56,218,7
-mls_2026,Lukasz Szpala,USA,33,105,5,3.18,0.15,3.52,23.7,111,471,16
 mls_2026,Ricardo Fierro,USA,32,124,10,3.88,0.31,2.78,27.4,37,143,4
 mls_2026,Ismir Pekmic,USA,31,161,7,5.19,0.23,2.55,25.2,75,376,2
 mls_2026,Sergii Demianchuk,USA,29,115,2,3.97,0.07,3.48,24.8,32,136,1
 mls_2026,Ramy Touchan,USA,26,124,6,4.77,0.23,2.81,27.7,119,582,14
+mls_2026,Ismail Elfath,USA,21,83,5,3.95,0.24,3.33,22.2,279,1073,37
 mls_2026,Elijio Arreguin,USA,20,83,3,4.15,0.15,3.1,29.5,20,83,3
-mls_2026,Ismail Elfath,USA,20,77,4,3.85,0.2,3.2,22.2,279,1073,37
-mls_2026,Ted Unkel,USA,12,59,8,4.92,0.67,3.0,,209,864,43
-mls_2026,Mark Allatin,USA,8,34,1,4.25,0.12,3.88,,32,148,3
+mls_2026,Ted Unkel,USA,13,64,8,4.92,0.62,2.85,,209,864,43
+mls_2026,Mark Allatin,USA,10,43,1,4.3,0.1,3.9,,32,148,3
 mls_2026,Nabil Bensalah,USA,8,30,1,3.75,0.12,2.0,26.2,18,54,2
 mls_2026,Natalie Simon,USA,6,15,1,2.5,0.17,4.33,24.5,19,42,3
 mls_2026,Joshua Encarnacion,USA,5,20,2,4.0,0.4,3.2,28.4,15,46,1
+mls_2026,Abdou Ndiaye,USA,4,18,1,4.5,0.25,3.75,28.0,13,40,2
 mls_2026,Michael Venne,Canada,4,20,1,5.0,0.25,3.0,30.3,10,42,2
-mls_2026,Abdou Ndiaye,USA,3,14,1,4.67,0.33,3.0,28.0,13,40,2
 mls_2026,Brandon Stevis,USA,3,8,1,2.67,0.33,4.0,33.0,7,20,0
 mls_2026,Katja Koroleva,USA,3,15,1,5.0,0.33,4.0,22.3,7,23,0
 mls_2026,Greg Dopka,USA,2,8,0,4.0,0.0,2.0,30.5,4,14,0

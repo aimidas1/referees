@@ -1,18 +1,18 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
-arabia_saudita_pro_league_2026_2027,Khaled Al Teris,Saudi Arabia,45,200,3,4.44,0.07,2.93,25.8,98,397,11
-arabia_saudita_pro_league_2026_2027,Majed Mohammed Al-Shamrani,Saudi Arabia,40,166,9,4.15,0.23,3.17,23.2,84,332,18
-arabia_saudita_pro_league_2026_2027,Faisal Suleiman Al-Balawi,Saudi Arabia,38,173,10,4.55,0.26,2.61,22.4,73,322,11
-arabia_saudita_pro_league_2026_2027,Mohammed Khled Hoish,Saudi Arabia,36,145,7,4.03,0.19,3.31,25.1,107,422,16
-arabia_saudita_pro_league_2026_2027,Shukri Alhunfush,Saudi Arabia,36,110,6,3.06,0.17,2.75,24.7,65,211,6
+arabia_saudita_pro_league_2026_2027,Khaled Al Teris,Saudi Arabia,46,206,3,4.48,0.07,2.91,25.8,98,397,11
+arabia_saudita_pro_league_2026_2027,Majed Mohammed Al-Shamrani,Saudi Arabia,41,169,10,4.12,0.24,3.24,23.2,84,332,18
+arabia_saudita_pro_league_2026_2027,Faisal Suleiman Al-Balawi,Saudi Arabia,39,176,11,4.51,0.28,2.62,22.4,74,326,11
+arabia_saudita_pro_league_2026_2027,Mohammed Khled Hoish,Saudi Arabia,37,149,7,4.03,0.19,3.24,25.1,107,422,16
+arabia_saudita_pro_league_2026_2027,Shukri Alhunfush,Saudi Arabia,37,113,6,3.05,0.16,2.76,24.7,65,211,6
 arabia_saudita_pro_league_2026_2027,Abdullah Al-Kharbosh,Saudi Arabia,29,111,4,3.83,0.14,2.59,22.5,40,161,5
 arabia_saudita_pro_league_2026_2027,Mohammed Sami Taher Al Ismail,Saudi Arabia,28,123,8,4.39,0.29,2.86,21.8,37,151,5
 arabia_saudita_pro_league_2026_2027,Abdullah Al-Owaidan,Saudi Arabia,22,76,3,3.45,0.14,2.91,24.1,22,80,4
 arabia_saudita_pro_league_2026_2027,Ahmad Al Rumaikhani,Saudi Arabia,22,62,6,2.82,0.27,2.73,24.3,42,141,5
+arabia_saudita_pro_league_2026_2027,Sami Ahmed Al-Jurays,Saudi Arabia,22,98,4,4.45,0.18,3.14,20.3,34,144,6
 arabia_saudita_pro_league_2026_2027,Abdullah Dhafer Al-Shehri,Saudi Arabia,20,67,6,3.35,0.3,3.75,21.4,27,90,5
-arabia_saudita_pro_league_2026_2027,Sami Ahmed Al-Jurays,Saudi Arabia,20,88,4,4.4,0.2,3.2,20.2,34,144,6
-arabia_saudita_pro_league_2026_2027,Abdullah Al-Harbi,Saudi Arabia,18,75,3,4.17,0.17,2.83,25.0,29,120,5
+arabia_saudita_pro_league_2026_2027,Abdullah Al-Harbi,Saudi Arabia,19,77,4,4.05,0.21,2.95,25.0,30,125,5
+arabia_saudita_pro_league_2026_2027,Abdulsamad Bakri,Saudi Arabia,17,79,5,4.65,0.29,2.94,26.1,28,116,3
 arabia_saudita_pro_league_2026_2027,Sultan Al-Harbi,Saudi Arabia,17,57,6,3.35,0.35,2.59,22.4,23,77,3
-arabia_saudita_pro_league_2026_2027,Abdulsamad Bakri,Saudi Arabia,16,75,5,4.69,0.31,3.0,26.1,27,113,3
 arabia_saudita_pro_league_2026_2027,Khalid Al-Ahmari,Saudi Arabia,16,65,4,4.06,0.25,2.75,24.3,16,69,2
 arabia_saudita_pro_league_2026_2027,Mohammed Nasser Abu Shaqara,Saudi Arabia,16,68,3,4.25,0.19,2.38,23.4,18,76,2
 arabia_saudita_pro_league_2026_2027,Ali Al-Qahtani,Saudi Arabia,15,56,2,3.73,0.13,2.33,19.4,17,58,3
@@ -21,7 +21,7 @@ arabia_saudita_pro_league_2026_2027,Donatas Rumsas,Lithuania,11,50,2,4.55,0.18,3
 arabia_saudita_pro_league_2026_2027,Nikola Dabanovic,Montenegro,10,32,0,3.2,0.0,2.5,18.5,110,408,7
 arabia_saudita_pro_league_2026_2027,Abdullah Zarban,Saudi Arabia,9,46,0,5.11,0.0,3.22,24.5,10,54,0
 arabia_saudita_pro_league_2026_2027,Fareeh Al-Jaloud,Saudi Arabia,9,35,3,3.89,0.33,2.44,20.3,10,43,2
-arabia_saudita_pro_league_2026_2027,Georgi Kabakov,Bulgaria,9,38,1,4.22,0.11,3.78,15.3,350,1951,38
+arabia_saudita_pro_league_2026_2027,Georgi Kabakov,Bulgaria,9,38,1,4.22,0.11,3.78,15.3,351,1954,38
 arabia_saudita_pro_league_2026_2027,Ahmed Mohammed Al-Rumaikhani,Saudi Arabia,8,30,0,3.75,0.0,2.75,24.9,17,60,0
 arabia_saudita_pro_league_2026_2027,Andris Treimanis,Latvia,8,30,0,3.75,0.0,2.88,24.5,134,639,10
 arabia_saudita_pro_league_2026_2027,Fareeh Al Jaloud,Saudi Arabia,8,37,1,4.62,0.12,2.0,20.3,22,89,2
@@ -51,26 +51,26 @@ arabia_saudita_pro_league_2026_2027,Harm Osmers,Germany,3,9,0,3.0,0.0,2.67,22.0,
 arabia_saudita_pro_league_2026_2027,Ibrahim Ahmed Al-Jurays,Saudi Arabia,3,7,1,2.33,0.33,3.67,20.7,4,9,1
 arabia_saudita_pro_league_2026_2027,Irfan Peljto,Bosnia & Herzegovina,3,15,4,5.0,1.33,5.0,31.5,126,565,14
 arabia_saudita_pro_league_2026_2027,Ivan Kružliak,Slovakia,3,13,2,4.33,0.67,3.0,23.0,349,1737,36
-arabia_saudita_pro_league_2026_2027,Joao Pedro Pinheiro,Portugal,3,7,0,2.33,0.0,4.0,,395,1838,49
+arabia_saudita_pro_league_2026_2027,Joao Pedro Pinheiro,Portugal,3,7,0,2.33,0.0,4.0,,396,1842,50
 arabia_saudita_pro_league_2026_2027,Luís Godinho,Portugal,3,7,0,2.33,0.0,4.0,18.7,363,1909,51
 arabia_saudita_pro_league_2026_2027,Mohammed Salem Al-Daqqash,Saudi Arabia,3,17,1,5.67,0.33,2.67,,7,33,1
+arabia_saudita_pro_league_2026_2027,Radu Marian Petrescu,Romania,3,7,0,2.33,0.0,2.67,24.0,348,1575,34
 arabia_saudita_pro_league_2026_2027,Sandro Schärer,Switzerland,3,13,0,4.33,0.0,3.67,24.0,356,1607,33
-arabia_saudita_pro_league_2026_2027,Urs Schnyder,Switzerland,3,11,1,3.67,0.33,4.33,17.0,332,1396,32
+arabia_saudita_pro_league_2026_2027,Urs Schnyder,Switzerland,3,11,1,3.67,0.33,4.33,17.0,331,1392,32
 arabia_saudita_pro_league_2026_2027,Abdallah Dafar,Saudi Arabia,2,7,2,3.5,1.0,2.0,,5,20,4
 arabia_saudita_pro_league_2026_2027,Abdullah Yahya Yahya Zarban,Saudi Arabia,2,12,0,6.0,0.0,1.0,23.5,1,7,0
 arabia_saudita_pro_league_2026_2027,Abdulrahman Al Sultan,Saudi Arabia,2,6,1,3.0,0.5,2.5,,11,37,3
 arabia_saudita_pro_league_2026_2027,Abdulsamad Ali Bakri,Saudi Arabia,2,10,0,5.0,0.0,3.0,30.5,2,12,0
 arabia_saudita_pro_league_2026_2027,César Ramos Palazuelos,Mexico,2,11,2,5.5,1.0,4.5,28.0,374,1633,95
-arabia_saudita_pro_league_2026_2027,Esteban Ostojich,Uruguay,2,6,0,3.0,0.0,1.5,,329,2181,82
+arabia_saudita_pro_league_2026_2027,Esteban Ostojich,Uruguay,2,6,0,3.0,0.0,1.5,,331,2193,82
 arabia_saudita_pro_league_2026_2027,Felix Zwayer,Germany,2,21,1,10.5,0.5,3.0,,540,2469,54
-arabia_saudita_pro_league_2026_2027,Gustavo Tejera,Uruguay,2,7,0,3.5,0.0,3.5,18.5,284,1429,40
-arabia_saudita_pro_league_2026_2027,Horatiu Fesnic,Romania,2,7,1,3.5,0.5,4.5,23.5,291,1489,38
-arabia_saudita_pro_league_2026_2027,Leandro Rey Hilfer,Argentina,2,8,0,4.0,0.0,5.0,,199,995,26
+arabia_saudita_pro_league_2026_2027,Gustavo Tejera,Uruguay,2,7,0,3.5,0.0,3.5,18.5,283,1422,40
+arabia_saudita_pro_league_2026_2027,Horatiu Fesnic,Romania,2,7,1,3.5,0.5,4.5,23.5,292,1492,38
+arabia_saudita_pro_league_2026_2027,Leandro Rey Hilfer,Argentina,2,8,0,4.0,0.0,5.0,,199,1004,26
 arabia_saudita_pro_league_2026_2027,Mamdouh Al Shahdan,Saudi Arabia,2,10,0,5.0,0.0,2.0,,14,63,0
 arabia_saudita_pro_league_2026_2027,Mohamed Al Smaail,Saudi Arabia,2,4,1,2.0,0.5,1.5,21.5,2,4,1
 arabia_saudita_pro_league_2026_2027,Mohammed Saif Al-Harbi,Saudi Arabia,2,12,0,6.0,0.0,1.5,,10,46,2
 arabia_saudita_pro_league_2026_2027,Nicolas Ramirez,Argentina,2,3,1,1.5,0.5,2.5,19.0,153,953,41
-arabia_saudita_pro_league_2026_2027,Radu Marian Petrescu,Romania,2,3,0,1.5,0.0,3.5,24.0,348,1575,34
 arabia_saudita_pro_league_2026_2027,Ricardo De Burgos Bengoetxea,Spain,2,6,1,3.0,0.5,2.0,20.0,370,1688,46
 arabia_saudita_pro_league_2026_2027,Slavko Vinčić,Slovenia,2,10,0,5.0,0.0,2.5,26.0,377,1575,37
 arabia_saudita_pro_league_2026_2027,Yael Falcon Perez,Argentina,2,5,1,2.5,0.5,1.5,22.0,229,1246,36
@@ -81,7 +81,7 @@ arabia_saudita_pro_league_2026_2027,Alireza Faghani,Australia,1,2,0,2.0,0.0,6.0,
 arabia_saudita_pro_league_2026_2027,Amin Mohamed Omar,Egypt,1,0,1,0.0,1.0,4.0,18.0,15,40,2
 arabia_saudita_pro_league_2026_2027,Andres Matonte,Uruguay,1,5,0,5.0,0.0,2.0,,292,1615,74
 arabia_saudita_pro_league_2026_2027,Andres Rojas,Colombia,1,2,0,2.0,0.0,2.0,,277,1581,64
-arabia_saudita_pro_league_2026_2027,Bastian Dankert,Germany,1,4,1,4.0,1.0,2.0,,357,1413,27
+arabia_saudita_pro_league_2026_2027,Bastian Dankert,Germany,1,4,1,4.0,1.0,2.0,,358,1419,27
 arabia_saudita_pro_league_2026_2027,Benoît Bastien,France,1,5,1,5.0,1.0,2.0,,441,1731,76
 arabia_saudita_pro_league_2026_2027,Bruno Arleu de Araujo,Brazil,1,2,0,2.0,0.0,2.0,,235,1290,34
 arabia_saudita_pro_league_2026_2027,Christian Dingert,Germany,1,2,1,2.0,1.0,3.0,,390,1675,37
@@ -89,9 +89,9 @@ arabia_saudita_pro_league_2026_2027,Clement Turpin,France,1,6,0,6.0,0.0,1.0,25.0
 arabia_saudita_pro_league_2026_2027,Cristian Garay,Chile,1,4,0,4.0,0.0,1.0,23.0,212,927,55
 arabia_saudita_pro_league_2026_2027,Duje Strukan,Croatia,1,9,1,9.0,1.0,2.0,,238,1163,16
 arabia_saudita_pro_league_2026_2027,E Al-Khaibari,Saudi Arabia,1,1,0,1.0,0.0,2.0,,1,1,0
-arabia_saudita_pro_league_2026_2027,Fedayi San,Switzerland,1,3,0,3.0,0.0,3.0,,324,1517,24
+arabia_saudita_pro_league_2026_2027,Fedayi San,Switzerland,1,3,0,3.0,0.0,3.0,,323,1512,24
 arabia_saudita_pro_league_2026_2027,Florian Badstubner,Germany,1,9,1,9.0,1.0,1.0,32.0,319,1191,28
-arabia_saudita_pro_league_2026_2027,François Letexier,France,1,3,1,3.0,1.0,4.0,18.0,354,1419,67
+arabia_saudita_pro_league_2026_2027,François Letexier,France,1,3,1,3.0,1.0,4.0,18.0,355,1422,67
 arabia_saudita_pro_league_2026_2027,Glenn Nyberg,Sweden,1,0,0,0.0,0.0,3.0,17.0,394,1290,24
 arabia_saudita_pro_league_2026_2027,Gustavo Correia,Portugal,1,3,0,3.0,0.0,5.0,,193,1092,58
 arabia_saudita_pro_league_2026_2027,Halil Umut Meler,Türkiye,1,4,2,4.0,2.0,3.0,,331,1626,42
@@ -100,7 +100,7 @@ arabia_saudita_pro_league_2026_2027,Igor Pajač,Croatia,1,4,0,4.0,0.0,3.0,,180,8
 arabia_saudita_pro_league_2026_2027,Ismail Elfath,USA,1,5,0,5.0,0.0,5.0,37.0,279,1073,37
 arabia_saudita_pro_league_2026_2027,Javier Alberola Rojas,Spain,1,3,0,3.0,0.0,3.0,20.0,276,1011,31
 arabia_saudita_pro_league_2026_2027,Jesus Gil Manzano,Spain,1,1,0,1.0,0.0,6.0,33.0,449,2285,56
-arabia_saudita_pro_league_2026_2027,José Luis Munuera Montero,Spain,1,4,1,4.0,1.0,3.0,22.0,316,1450,54
+arabia_saudita_pro_league_2026_2027,José Luis Munuera Montero,Spain,1,4,1,4.0,1.0,3.0,22.0,315,1445,54
 arabia_saudita_pro_league_2026_2027,José María Sánchez Martínez,Spain,1,8,0,8.0,0.0,6.0,22.0,410,2240,43
 arabia_saudita_pro_league_2026_2027,Juan Martinez Munuera,Spain,1,3,0,3.0,0.0,4.0,21.0,348,1664,42
 arabia_saudita_pro_league_2026_2027,Julian Weinberger,Austria,1,3,1,3.0,1.0,3.0,,315,1458,35
@@ -117,7 +117,7 @@ arabia_saudita_pro_league_2026_2027,Rafael Rodrigo Klein,Brazil,1,4,0,4.0,0.0,2.
 arabia_saudita_pro_league_2026_2027,Raphael Claus,Brazil,1,6,0,6.0,0.0,4.0,27.0,402,1743,61
 arabia_saudita_pro_league_2026_2027,Sami Al Jires,Saudi Arabia,1,8,0,8.0,0.0,1.0,23.0,8,30,0
 arabia_saudita_pro_league_2026_2027,Sascha Stegemann,Germany,1,7,0,7.0,0.0,2.0,22.0,404,1578,38
-arabia_saudita_pro_league_2026_2027,Sebastian Zunino,Argentina,1,1,1,1.0,1.0,5.0,,127,595,37
+arabia_saudita_pro_league_2026_2027,Sebastian Zunino,Argentina,1,1,1,1.0,1.0,5.0,,128,598,37
 arabia_saudita_pro_league_2026_2027,Sultan Akiri,Saudi Arabia,1,2,1,2.0,1.0,5.0,,1,2,1
 arabia_saudita_pro_league_2026_2027,Vassilis Fotias,Greece,1,3,0,3.0,0.0,6.0,25.0,158,748,16
 arabia_saudita_pro_league_2026_2027,Wilmar Roldan,Colombia,1,6,0,6.0,0.0,2.0,,431,2182,124
