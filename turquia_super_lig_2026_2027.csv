@@ -1,9 +1,9 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
-turquia_super_lig_2026_2027,Cihan Aydin,Türkiye,50,219,14,4.38,0.28,2.6,27.1,143,579,23
+turquia_super_lig_2026_2027,Cihan Aydin,Türkiye,51,228,14,4.47,0.27,2.63,27.1,144,583,24
 turquia_super_lig_2026_2027,Oguzhan Cakir,Türkiye,48,204,9,4.25,0.19,2.75,29.1,103,436,6
 turquia_super_lig_2026_2027,Atilla Karaoglan,Türkiye,47,281,15,5.98,0.32,3.02,26.8,201,1117,26
+turquia_super_lig_2026_2027,Halil Umut Meler,Türkiye,46,204,12,4.43,0.26,3.07,26.3,331,1626,42
 turquia_super_lig_2026_2027,Mehmet Türkmen,Türkiye,46,148,9,3.22,0.2,3.15,25.7,88,329,14
-turquia_super_lig_2026_2027,Halil Umut Meler,Türkiye,45,199,11,4.42,0.24,3.04,26.3,331,1626,42
 turquia_super_lig_2026_2027,Ali Sansalan,Türkiye,42,211,13,5.02,0.31,3.0,26.5,187,936,25
 turquia_super_lig_2026_2027,Ozan Ergun,Türkiye,42,217,9,5.17,0.21,3.24,25.5,91,455,13
 turquia_super_lig_2026_2027,Yasin Kol,Türkiye,42,234,16,5.57,0.38,2.33,27.7,141,777,25
@@ -11,35 +11,36 @@ turquia_super_lig_2026_2027,Kadir Saglam,Türkiye,38,231,14,6.08,0.37,3.11,29.5,
 turquia_super_lig_2026_2027,Cagdas Altay,Türkiye,34,144,6,4.24,0.18,3.76,25.4,111,500,13
 turquia_super_lig_2026_2027,Alper Akarsu,Türkiye,30,127,3,4.23,0.1,3.1,25.2,83,374,10
 turquia_super_lig_2026_2027,Batuhan Kolak,Türkiye,26,112,6,4.31,0.23,2.58,27.0,58,280,11
+turquia_super_lig_2026_2027,Zorbay Kucuk,Türkiye,26,126,10,4.85,0.38,2.08,30.8,152,750,24
 turquia_super_lig_2026_2027,Adnan Deniz Kayatepe,Türkiye,25,105,3,4.2,0.12,2.72,27.6,68,265,5
-turquia_super_lig_2026_2027,Zorbay Kucuk,Türkiye,25,121,9,4.84,0.36,2.0,30.8,152,750,24
 turquia_super_lig_2026_2027,Umit Ozturk,Türkiye,24,117,4,4.88,0.17,2.54,25.7,227,1172,31
 turquia_super_lig_2026_2027,Ali Yilmaz,Türkiye,22,102,4,4.64,0.18,2.5,25.6,67,315,9
 turquia_super_lig_2026_2027,Direnc Tonusluoglu,Türkiye,21,106,3,5.05,0.14,2.76,21.0,113,495,17
 turquia_super_lig_2026_2027,Abdullah Bugra Taskinsoy,Türkiye,16,56,2,3.5,0.12,2.25,23.1,78,328,14
 turquia_super_lig_2026_2027,Oguzhan Aksu,Türkiye,16,49,2,3.06,0.12,2.12,23.3,81,362,19
+turquia_super_lig_2026_2027,Arda Kardesler,Türkiye,15,78,1,5.2,0.07,3.2,29.7,211,855,13
 turquia_super_lig_2026_2027,Muhammetali Metoglu,Türkiye,15,94,4,6.27,0.27,3.0,,72,383,10
-turquia_super_lig_2026_2027,Arda Kardesler,Türkiye,14,68,0,4.86,0.0,3.36,29.7,211,855,13
+turquia_super_lig_2026_2027,Burak Pakkan,Türkiye,14,91,7,6.5,0.5,3.07,,89,501,19
 turquia_super_lig_2026_2027,Gurcan Hasova,Türkiye,14,71,2,5.07,0.14,2.79,26.0,58,303,7
-turquia_super_lig_2026_2027,Burak Pakkan,Türkiye,13,84,7,6.46,0.54,3.31,,89,501,19
 turquia_super_lig_2026_2027,Omer Tolga Guldibi,Türkiye,10,58,2,5.8,0.2,2.2,29.0,53,269,5
 turquia_super_lig_2026_2027,Resat Onur Coskunses,Türkiye,10,35,2,3.5,0.2,1.9,27.7,53,233,10
 turquia_super_lig_2026_2027,Yigit Arslan,Türkiye,10,42,5,4.2,0.5,3.2,30.1,113,571,24
 turquia_super_lig_2026_2027,Emre Kargin,Türkiye,9,58,2,6.44,0.22,3.11,,66,327,14
-turquia_super_lig_2026_2027,Turgut Doman,Türkiye,7,38,2,5.43,0.29,3.0,,102,428,11
+turquia_super_lig_2026_2027,Turgut Doman,Türkiye,8,40,2,5.0,0.25,3.0,,103,432,11
+turquia_super_lig_2026_2027,Omer Faruk Turtay,Türkiye,7,22,1,3.14,0.14,3.14,27.2,68,271,8
 turquia_super_lig_2026_2027,Fatih Tokail,Türkiye,6,33,1,5.5,0.17,3.5,29.8,47,213,7
-turquia_super_lig_2026_2027,Omer Faruk Turtay,Türkiye,6,19,0,3.17,0.0,3.0,27.2,68,271,8
 turquia_super_lig_2026_2027,Davut Dakul Celik,Türkiye,5,29,0,5.8,0.0,1.8,30.8,50,247,6
 turquia_super_lig_2026_2027,Erdem Mertoglu,Türkiye,5,29,0,5.8,0.0,2.2,26.4,58,240,6
 turquia_super_lig_2026_2027,Alpaslan Sen,Türkiye,4,22,2,5.5,0.5,4.0,31.7,55,242,16
 turquia_super_lig_2026_2027,Erkan Ozdamar,Türkiye,3,18,0,6.0,0.0,2.33,,124,611,20
-turquia_super_lig_2026_2027,Melek Dakan,Türkiye,3,9,1,3.0,0.33,3.0,23.0,8,31,2
+turquia_super_lig_2026_2027,Melek Dakan,Türkiye,3,9,1,3.0,0.33,3.0,23.0,9,36,2
+turquia_super_lig_2026_2027,Volkan Bayarslan,Türkiye,3,19,0,6.33,0.0,2.0,,202,821,15
 turquia_super_lig_2026_2027,Asen Albayrak,Türkiye,2,11,1,5.5,0.5,4.0,22.0,12,38,1
-turquia_super_lig_2026_2027,Volkan Bayarslan,Türkiye,2,14,0,7.0,0.0,3.0,,202,821,15
+turquia_super_lig_2026_2027,Tugay Kaan Numanoglu,Türkiye,2,10,0,5.0,0.0,2.5,,103,486,7
 turquia_super_lig_2026_2027,Abdulkadir Bitigen,Türkiye,1,0,0,0.0,0.0,2.0,,170,866,33
 turquia_super_lig_2026_2027,Bahattin Simsek,Türkiye,1,3,0,3.0,0.0,3.0,,114,427,18
 turquia_super_lig_2026_2027,Burak Seker,Türkiye,1,2,0,2.0,0.0,8.0,,99,415,11
+turquia_super_lig_2026_2027,Mert Guzenge,Türkiye,1,1,0,1.0,0.0,2.0,,86,406,4
 turquia_super_lig_2026_2027,Murat Erdogan,Türkiye,1,4,0,4.0,0.0,3.0,,79,356,7
 turquia_super_lig_2026_2027,Sarperbaris Saka,Türkiye,1,2,0,2.0,0.0,3.0,,139,611,13
 turquia_super_lig_2026_2027,Slavko Vinčić,Slovenia,1,7,0,7.0,0.0,0.0,,377,1575,37
-turquia_super_lig_2026_2027,Tugay Kaan Numanoglu,Türkiye,1,5,0,5.0,0.0,4.0,,103,486,7
