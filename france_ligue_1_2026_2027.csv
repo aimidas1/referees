@@ -1,25 +1,26 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
-france_ligue_1_2026_2027,Eric Wattellier,France,45,148,12,3.29,0.27,3.36,20.7,224,694,32
+france_ligue_1_2026_2027,Eric Wattellier,France,46,154,12,3.35,0.26,3.35,21.4,224,694,32
 france_ligue_1_2026_2027,Jérôme Brisard,France,44,185,14,4.2,0.32,3.09,24.4,293,1127,64
-france_ligue_1_2026_2027,Willy Delajod,France,44,157,7,3.57,0.16,2.75,24.0,266,1013,43
-france_ligue_1_2026_2027,Clement Turpin,France,43,139,6,3.23,0.14,3.07,23.5,534,1811,104
-france_ligue_1_2026_2027,Jeremie Pignard,France,43,177,13,4.12,0.3,2.95,23.4,202,860,38
-france_ligue_1_2026_2027,Jeremy Stinat,France,41,156,10,3.8,0.24,2.93,23.5,222,792,32
-france_ligue_1_2026_2027,Marc Bollengier,France,41,156,13,3.8,0.32,2.76,27.4,113,422,15
-france_ligue_1_2026_2027,Mathieu Vernice,France,40,178,10,4.45,0.25,2.52,27.1,135,581,25
-france_ligue_1_2026_2027,François Letexier,France,39,148,18,3.79,0.46,2.77,23.4,355,1422,67
-france_ligue_1_2026_2027,Thomas Leonard,France,39,144,6,3.69,0.15,3.03,24.3,272,1052,43
-france_ligue_1_2026_2027,Benoît Bastien,France,38,142,6,3.74,0.16,3.26,22.3,441,1731,76
-france_ligue_1_2026_2027,Bastien Dechepy,France,37,162,8,4.38,0.22,2.81,24.8,186,735,39
-france_ligue_1_2026_2027,Hakim Ben el Salem Hadj,France,37,149,9,4.03,0.24,3.08,23.4,284,1127,45
-france_ligue_1_2026_2027,Benoît Millot,France,32,124,12,3.88,0.38,2.84,26.3,218,857,37
-france_ligue_1_2026_2027,Abdelatif Kherradji,France,29,108,7,3.72,0.24,2.76,28.4,127,482,22
-france_ligue_1_2026_2027,Romain Lissorgue,France,29,108,9,3.72,0.31,2.83,26.1,184,697,26
-france_ligue_1_2026_2027,Stephanie Frappart,France,29,115,4,3.97,0.14,3.07,24.3,286,1050,40
-france_ligue_1_2026_2027,Ruddy Buquet,France,25,81,3,3.24,0.12,3.04,23.0,474,1857,72
+france_ligue_1_2026_2027,Willy Delajod,France,44,157,7,3.57,0.16,2.75,23.0,266,1013,43
+france_ligue_1_2026_2027,Clement Turpin,France,43,139,6,3.23,0.14,3.07,23.3,536,1816,104
+france_ligue_1_2026_2027,Jeremie Pignard,France,43,177,13,4.12,0.3,2.95,22.7,202,860,38
+france_ligue_1_2026_2027,Jeremy Stinat,France,41,156,10,3.8,0.24,2.93,23.0,222,792,32
+france_ligue_1_2026_2027,Marc Bollengier,France,41,156,13,3.8,0.32,2.76,26.8,113,422,15
+france_ligue_1_2026_2027,François Letexier,France,40,152,18,3.8,0.45,2.77,22.2,355,1422,67
+france_ligue_1_2026_2027,Mathieu Vernice,France,40,178,10,4.45,0.25,2.52,26.2,135,581,25
+france_ligue_1_2026_2027,Thomas Leonard,France,39,144,6,3.69,0.15,3.03,24.4,272,1052,43
+france_ligue_1_2026_2027,Bastien Dechepy,France,38,169,8,4.45,0.21,2.84,25.4,186,735,39
+france_ligue_1_2026_2027,Benoît Bastien,France,38,142,6,3.74,0.16,3.26,23.1,441,1731,76
+france_ligue_1_2026_2027,Hakim Ben el Salem Hadj,France,38,153,9,4.03,0.24,3.03,24.9,285,1130,45
+france_ligue_1_2026_2027,Benoît Millot,France,33,129,12,3.91,0.36,2.82,25.5,218,857,37
+france_ligue_1_2026_2027,Stephanie Frappart,France,30,117,4,3.9,0.13,3.03,25.8,286,1050,40
+france_ligue_1_2026_2027,Abdelatif Kherradji,France,29,108,7,3.72,0.24,2.76,27.7,127,482,22
+france_ligue_1_2026_2027,Romain Lissorgue,France,29,108,9,3.72,0.31,2.83,27.4,184,697,26
+france_ligue_1_2026_2027,Ruddy Buquet,France,26,85,4,3.27,0.15,3.04,23.0,474,1857,72
 france_ligue_1_2026_2027,Guillaume Paradis,France,23,94,4,4.09,0.17,2.7,25.5,131,539,24
-france_ligue_1_2026_2027,Gael Angoula,France,21,73,3,3.48,0.14,3.0,20.5,135,445,17
-france_ligue_1_2026_2027,Florent Batta,France,12,48,3,4.0,0.25,2.0,,272,985,37
+france_ligue_1_2026_2027,Gael Angoula,France,21,73,3,3.48,0.14,3.0,21.6,135,445,17
+france_ligue_1_2026_2027,Florent Batta,France,13,48,3,3.69,0.23,2.15,22.5,272,985,37
 france_ligue_1_2026_2027,Aurelien Petit,France,6,13,0,2.17,0.0,3.67,27.0,236,856,54
 france_ligue_1_2026_2027,Azzedine Souifi,France,6,24,0,4.0,0.0,1.5,27.3,69,269,6
 france_ligue_1_2026_2027,Geoffrey Kubler,French Guiana,6,26,1,4.33,0.17,2.5,25.8,48,185,9
+france_ligue_1_2026_2027,Pierre Gaillouste,France,1,3,0,3.0,0.0,1.0,20.0,193,677,48
