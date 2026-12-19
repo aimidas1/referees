@@ -1,25 +1,25 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
 italia_serie_a_2026_2027,Daniele Doveri,Italy,49,160,8,3.27,0.16,2.37,23.3,302,1304,30
-italia_serie_a_2026_2027,Davide Massa,Italy,47,213,14,4.53,0.3,2.34,26.5,395,1835,55
-italia_serie_a_2026_2027,Simone Sozza,Italy,44,158,10,3.59,0.23,2.91,23.8,208,937,27
+italia_serie_a_2026_2027,Davide Massa,Italy,48,220,14,4.58,0.29,2.38,26.5,395,1835,55
+italia_serie_a_2026_2027,Simone Sozza,Italy,45,163,10,3.62,0.22,3.02,23.8,208,937,27
 italia_serie_a_2026_2027,Luca Zufferli,Italy,42,119,7,2.83,0.17,3.02,23.3,115,438,20
 italia_serie_a_2026_2027,Maurizio Mariani,Italy,42,161,6,3.83,0.14,2.43,24.7,361,1664,61
 italia_serie_a_2026_2027,Andrea Colombo,Italy,40,183,10,4.58,0.25,2.65,25.9,138,680,26
 italia_serie_a_2026_2027,Michael Fabbri,Italy,40,161,13,4.03,0.33,1.9,24.6,280,1339,41
-italia_serie_a_2026_2027,Daniele Chiffi,Italy,38,116,10,3.05,0.26,2.58,21.2,299,1242,52
-italia_serie_a_2026_2027,Federico La Penna,Italy,36,150,6,4.17,0.17,2.53,27.4,251,1242,38
-italia_serie_a_2026_2027,Luca Pairetto,Italy,35,158,12,4.51,0.34,2.89,24.9,288,1419,54
+italia_serie_a_2026_2027,Daniele Chiffi,Italy,39,122,12,3.13,0.31,2.54,21.6,299,1242,52
+italia_serie_a_2026_2027,Federico La Penna,Italy,37,154,6,4.16,0.16,2.49,27.2,251,1242,38
+italia_serie_a_2026_2027,Luca Pairetto,Italy,36,161,12,4.47,0.33,2.83,25.0,288,1419,54
+italia_serie_a_2026_2027,Marco Guida,Italy,35,137,7,3.91,0.2,2.46,24.0,340,1554,49
 italia_serie_a_2026_2027,Marco Di Bello,Italy,34,95,5,2.79,0.15,2.56,25.7,297,1376,52
-italia_serie_a_2026_2027,Marco Guida,Italy,34,136,7,4.0,0.21,2.41,24.1,340,1554,49
+italia_serie_a_2026_2027,Ermanno Feliciani,Italy,33,88,1,2.67,0.03,3.09,23.3,83,320,9
 italia_serie_a_2026_2027,Gianluca Manganiello,Italy,33,112,6,3.39,0.18,2.21,24.6,280,1217,52
-italia_serie_a_2026_2027,Ermanno Feliciani,Italy,32,86,1,2.69,0.03,3.03,23.3,82,317,9
+italia_serie_a_2026_2027,Juan Luca Sacchi,Italy,33,113,4,3.42,0.12,2.82,24.8,271,1156,34
 italia_serie_a_2026_2027,Matteo Marcenaro,Italy,32,148,8,4.62,0.25,2.72,23.8,109,529,26
 italia_serie_a_2026_2027,Matteo Marchetti,Italy,32,121,11,3.78,0.34,2.47,24.9,137,559,28
-italia_serie_a_2026_2027,Juan Luca Sacchi,Italy,31,107,4,3.45,0.13,2.77,24.7,271,1156,34
 italia_serie_a_2026_2027,Fabio Maresca,Italy,30,139,11,4.63,0.37,2.67,25.5,299,1648,81
 italia_serie_a_2026_2027,Livio Marinelli,Italy,30,100,7,3.33,0.23,2.77,25.3,229,1022,39
 italia_serie_a_2026_2027,Antonio Rapuano,Italy,29,131,12,4.52,0.41,2.34,26.7,247,1214,46
-italia_serie_a_2026_2027,Francesco Fourneau,Italy,28,116,1,4.14,0.04,3.11,26.0,206,987,43
+italia_serie_a_2026_2027,Francesco Fourneau,Italy,29,119,1,4.1,0.03,3.21,26.1,206,987,43
 italia_serie_a_2026_2027,Giovanni Ayroldi,Italy,27,138,12,5.11,0.44,2.56,27.1,153,841,34
 italia_serie_a_2026_2027,Rosario Abisso,Italy,26,98,8,3.77,0.31,2.62,23.9,253,1324,55
 italia_serie_a_2026_2027,Marco Piccinini,Italy,25,97,5,3.88,0.2,2.48,24.8,232,1077,40
@@ -31,8 +31,8 @@ italia_serie_a_2026_2027,Paride Tremolada,Italy,10,50,3,5.0,0.3,2.7,23.9,79,417,
 italia_serie_a_2026_2027,Davide Di Marco,Italy,9,26,1,2.89,0.11,3.0,22.1,72,333,9
 italia_serie_a_2026_2027,Federico Dionisi,Italy,9,34,1,3.78,0.11,2.22,27.6,169,732,20
 italia_serie_a_2026_2027,Antonio Giua,Italy,8,31,3,3.88,0.38,3.0,20.8,184,852,34
-italia_serie_a_2026_2027,Maria Sole Ferrieri Caputi,Italy,8,22,2,2.75,0.25,2.0,23.1,99,369,9
-italia_serie_a_2026_2027,Gianluca Aureliano,Italy,7,19,2,2.71,0.29,2.57,23.7,235,1158,63
+italia_serie_a_2026_2027,Gianluca Aureliano,Italy,8,27,3,3.38,0.38,2.62,23.8,235,1158,63
+italia_serie_a_2026_2027,Maria Sole Ferrieri Caputi,Italy,8,22,2,2.75,0.25,2.0,23.1,100,372,9
 italia_serie_a_2026_2027,Andrea Calzavara,Italy,6,20,0,3.33,0.0,2.5,25.5,79,411,14
 italia_serie_a_2026_2027,Daniele Perenzoni,Italy,6,22,1,3.67,0.17,2.0,24.5,80,383,19
 italia_serie_a_2026_2027,Giuseppe Mucera,Italy,5,13,0,2.6,0.0,2.4,24.0,73,260,25
@@ -40,8 +40,8 @@ italia_serie_a_2026_2027,Luca Massimi,Italy,5,18,2,3.6,0.4,2.0,25.6,171,801,33
 italia_serie_a_2026_2027,Alberto Santoro,Italy,3,15,0,5.0,0.0,2.0,26.7,75,398,10
 italia_serie_a_2026_2027,Alessandro Prontera,Italy,3,13,0,4.33,0.0,4.0,23.3,159,752,44
 italia_serie_a_2026_2027,Andrea Zanotti,Italy,3,11,1,3.67,0.33,3.0,20.0,70,315,7
+italia_serie_a_2026_2027,Daniele Orsato,Italy,3,10,0,3.33,0.0,2.33,20.0,381,1911,32
 italia_serie_a_2026_2027,Claudio Giuseppe Allegretta,Italy,2,8,1,4.0,0.5,3.0,19.5,56,241,6
-italia_serie_a_2026_2027,Daniele Orsato,Italy,2,6,0,3.0,0.0,2.5,19.0,381,1911,32
 italia_serie_a_2026_2027,Ivano Pezzuto,Italy,2,7,0,3.5,0.0,0.0,30.0,236,1185,43
 italia_serie_a_2026_2027,Mario Perri,Italy,2,9,0,4.5,0.0,3.5,28.5,79,372,7
 italia_serie_a_2026_2027,Daniele Rutella,Italy,1,1,0,1.0,0.0,2.0,17.0,46,281,7
