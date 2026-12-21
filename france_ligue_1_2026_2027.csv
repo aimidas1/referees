@@ -1,17 +1,17 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
 france_ligue_1_2026_2027,Eric Wattellier,France,52,172,12,3.31,0.23,3.29,21.4,225,696,32
+france_ligue_1_2026_2027,Jeremie Pignard,France,50,211,14,4.22,0.28,3.1,23.1,203,867,38
+france_ligue_1_2026_2027,Jérôme Brisard,France,50,208,16,4.16,0.32,3.06,24.3,294,1134,64
 france_ligue_1_2026_2027,Willy Delajod,France,50,183,8,3.66,0.16,2.86,23.4,267,1017,43
 france_ligue_1_2026_2027,Clement Turpin,France,49,159,6,3.24,0.12,2.92,23.1,541,1829,105
-france_ligue_1_2026_2027,Jeremie Pignard,France,49,205,14,4.18,0.29,3.06,23.2,203,867,38
-france_ligue_1_2026_2027,Jérôme Brisard,France,49,205,16,4.18,0.33,3.06,24.2,294,1134,64
 france_ligue_1_2026_2027,Jeremy Stinat,France,46,175,13,3.8,0.28,2.89,23.0,223,795,33
 france_ligue_1_2026_2027,Marc Bollengier,France,46,183,17,3.98,0.37,2.74,26.7,114,429,15
+france_ligue_1_2026_2027,François Letexier,France,45,175,18,3.89,0.4,2.82,22.2,357,1430,67
 france_ligue_1_2026_2027,Benoît Bastien,France,44,167,7,3.8,0.16,3.23,23.2,441,1731,76
-france_ligue_1_2026_2027,François Letexier,France,44,166,18,3.77,0.41,2.77,22.1,357,1430,67
-france_ligue_1_2026_2027,Mathieu Vernice,France,43,190,12,4.42,0.28,2.6,25.7,135,581,25
+france_ligue_1_2026_2027,Mathieu Vernice,France,44,192,12,4.36,0.27,2.64,25.8,135,581,25
+france_ligue_1_2026_2027,Bastien Dechepy,France,43,198,10,4.6,0.23,2.93,25.8,187,738,39
+france_ligue_1_2026_2027,Hakim Ben el Salem Hadj,France,43,176,9,4.09,0.21,2.93,25.0,285,1130,45
 france_ligue_1_2026_2027,Thomas Leonard,France,43,159,6,3.7,0.14,3.07,24.2,272,1052,43
-france_ligue_1_2026_2027,Bastien Dechepy,France,42,190,10,4.52,0.24,2.95,25.7,187,738,39
-france_ligue_1_2026_2027,Hakim Ben el Salem Hadj,France,42,173,9,4.12,0.21,3.0,25.1,285,1130,45
 france_ligue_1_2026_2027,Benoît Millot,France,36,143,12,3.97,0.33,2.92,26.0,219,866,37
 france_ligue_1_2026_2027,Stephanie Frappart,France,34,130,6,3.82,0.18,2.94,26.0,286,1050,40
 france_ligue_1_2026_2027,Romain Lissorgue,France,33,131,9,3.97,0.27,2.85,27.5,186,705,26
@@ -19,7 +19,7 @@ france_ligue_1_2026_2027,Ruddy Buquet,France,31,104,7,3.35,0.23,2.87,23.3,475,18
 france_ligue_1_2026_2027,Abdelatif Kherradji,France,29,108,7,3.72,0.24,2.76,27.7,128,485,22
 france_ligue_1_2026_2027,Gael Angoula,France,24,82,3,3.42,0.12,2.88,21.8,136,451,17
 france_ligue_1_2026_2027,Guillaume Paradis,France,23,94,4,4.09,0.17,2.7,25.5,132,543,24
-france_ligue_1_2026_2027,Florent Batta,France,16,60,4,3.75,0.25,2.75,23.4,272,985,37
+france_ligue_1_2026_2027,Florent Batta,France,17,65,5,3.82,0.29,2.76,23.5,272,985,37
 france_ligue_1_2026_2027,Aurelien Petit,France,6,13,0,2.17,0.0,3.67,27.0,236,856,54
 france_ligue_1_2026_2027,Azzedine Souifi,France,6,24,0,4.0,0.0,1.5,27.3,69,269,6
 france_ligue_1_2026_2027,Geoffrey Kubler,French Guiana,6,26,1,4.33,0.17,2.5,25.8,48,185,9
