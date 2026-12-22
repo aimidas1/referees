@@ -1,25 +1,25 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
-japao_j1_league_2026_2027,Akihiko Ikeuchi,Japan,72,178,9,2.47,0.12,2.53,19.9,204,573,15
-japao_j1_league_2026_2027,Futoshi Nakamura,Japan,66,184,8,2.79,0.12,2.67,21.8,186,538,10
+japao_j1_league_2026_2027,Akihiko Ikeuchi,Japan,73,180,9,2.47,0.12,2.49,19.9,204,573,15
+japao_j1_league_2026_2027,Futoshi Nakamura,Japan,67,187,8,2.79,0.12,2.66,21.9,186,538,10
 japao_j1_league_2026_2027,Koichiro Fukushima,Japan,65,124,5,1.91,0.08,2.57,22.8,243,404,8
 japao_j1_league_2026_2027,Hiroyuki Kimura,Japan,63,184,5,2.92,0.08,2.73,23.6,298,847,18
 japao_j1_league_2026_2027,Masuya Ueda,Japan,59,162,9,2.75,0.15,2.39,24.0,175,452,11
-japao_j1_league_2026_2027,Hayato Shimizu,Japan,55,143,6,2.6,0.11,2.8,20.2,126,294,11
-japao_j1_league_2026_2027,Koei Koya,Japan,53,135,7,2.55,0.13,2.55,22.2,110,261,5
+japao_j1_league_2026_2027,Hayato Shimizu,Japan,56,145,7,2.59,0.12,2.79,20.2,126,294,11
+japao_j1_league_2026_2027,Koei Koya,Japan,54,140,7,2.59,0.13,2.56,22.4,111,265,5
+japao_j1_league_2026_2027,Hiroki Kasahara,Japan,52,150,8,2.88,0.15,2.67,23.1,136,375,11
 japao_j1_league_2026_2027,Koji Takasaki,Japan,52,154,9,2.96,0.17,2.27,22.4,63,197,6
-japao_j1_league_2026_2027,Hiroki Kasahara,Japan,51,147,8,2.88,0.16,2.67,23.2,136,375,11
 japao_j1_league_2026_2027,Takafumi Mikuriya,Japan,50,105,6,2.1,0.12,2.16,23.0,76,169,6
 japao_j1_league_2026_2027,Jumpei Iida,Japan,46,134,4,2.91,0.09,2.83,23.5,262,751,14
 japao_j1_league_2026_2027,Ryo Tanimoto,Japan,45,98,3,2.18,0.07,2.16,22.7,113,283,8
-japao_j1_league_2026_2027,Yudai Yamamoto,Japan,39,106,2,2.72,0.05,2.44,26.6,280,849,11
-japao_j1_league_2026_2027,Yusuke Araki,Japan,39,100,5,2.56,0.13,2.77,21.6,209,607,19
+japao_j1_league_2026_2027,Yudai Yamamoto,Japan,40,110,2,2.75,0.05,2.48,26.9,280,849,11
+japao_j1_league_2026_2027,Yusuke Araki,Japan,40,100,5,2.5,0.12,2.77,21.6,210,611,19
 japao_j1_league_2026_2027,Koki Nagamine,Japan,33,91,4,2.76,0.12,2.61,21.0,45,147,5
 japao_j1_league_2026_2027,Atsushi Uemura,Japan,32,102,4,3.19,0.12,2.75,23.1,48,151,3
 japao_j1_league_2026_2027,Yoshiro Imamura,Japan,32,89,6,2.78,0.19,2.72,24.5,192,531,17
 japao_j1_league_2026_2027,Yusuke Ohashi,Japan,31,59,5,1.9,0.16,2.84,19.6,38,80,4
 japao_j1_league_2026_2027,Yoshimi Yamashita,Japan,30,54,2,1.8,0.07,2.83,22.6,67,133,4
 japao_j1_league_2026_2027,Keigo Sendachi,Japan,27,77,2,2.85,0.07,2.19,21.1,27,82,1
-japao_j1_league_2026_2027,Shu Kawamata,Japan,26,54,5,2.08,0.19,2.65,22.6,34,70,4
+japao_j1_league_2026_2027,Shu Kawamata,Japan,27,55,5,2.04,0.19,2.63,22.6,34,70,4
 japao_j1_league_2026_2027,Atsushi Uemura,Japan,23,55,3,2.39,0.13,2.3,23.0,25,60,2
 japao_j1_league_2026_2027,Takuto Okabe,Japan,23,57,3,2.48,0.13,2.43,25.5,169,403,11
 japao_j1_league_2026_2027,Yuzo Sutani,Japan,21,39,4,1.86,0.19,3.33,21.4,20,39,1
@@ -36,14 +36,14 @@ japao_j1_league_2026_2027,Abdulhadi Alasmar Al-Ruaile,Qatar,3,6,1,2.0,0.33,1.67,
 japao_j1_league_2026_2027,Ali Mohamed Ahmed,,3,10,1,3.33,0.33,1.67,21.0,3,11,0
 japao_j1_league_2026_2027,Atsushi Kamimura,Japan,3,7,0,2.33,0.0,4.0,23.0,2,5,0
 japao_j1_league_2026_2027,Damian Sylwestrzak,Poland,3,7,0,2.33,0.0,4.0,16.7,204,991,16
-japao_j1_league_2026_2027,Faisal Suleiman Al-Balawi,Saudi Arabia,3,9,0,3.0,0.0,2.67,22.7,76,335,12
+japao_j1_league_2026_2027,Faisal Suleiman Al-Balawi,Saudi Arabia,3,9,0,3.0,0.0,2.67,22.7,77,338,12
 japao_j1_league_2026_2027,Florian Badstubner,Germany,3,7,0,2.33,0.0,1.33,23.7,321,1201,28
-japao_j1_league_2026_2027,Florian Exner,Germany,3,14,0,4.67,0.0,3.33,23.3,188,813,20
-japao_j1_league_2026_2027,Harm Osmers,Germany,3,7,0,2.33,0.0,4.33,22.0,374,1574,34
+japao_j1_league_2026_2027,Florian Exner,Germany,3,14,0,4.67,0.0,3.33,23.3,189,818,20
+japao_j1_league_2026_2027,Harm Osmers,Germany,3,7,0,2.33,0.0,4.33,22.0,375,1578,34
 japao_j1_league_2026_2027,Koei Hut,Japan,3,7,0,2.33,0.0,2.33,24.0,9,27,1
 japao_j1_league_2026_2027,Koya Yukie,Japan,3,8,2,2.67,0.67,3.33,20.3,5,11,1
 japao_j1_league_2026_2027,Martin Petersen,Germany,3,7,0,2.33,0.0,3.0,14.3,328,1352,31
-japao_j1_league_2026_2027,Sascha Stegemann,Germany,3,11,0,3.67,0.0,2.33,26.7,406,1590,38
+japao_j1_league_2026_2027,Sascha Stegemann,Germany,3,11,0,3.67,0.0,2.33,26.7,407,1597,39
 japao_j1_league_2026_2027,Ismail Elfath,USA,2,6,0,3.0,0.0,1.0,25.0,279,1073,37
 japao_j1_league_2026_2027,Keigo Sentatsu,Japan,2,8,0,4.0,0.0,2.5,24.5,1,4,0
 japao_j1_league_2026_2027,Lewis Smith,England,2,6,0,3.0,0.0,4.5,23.0,153,561,6
