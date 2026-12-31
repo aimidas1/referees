@@ -1,8 +1,8 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
 liga_mx_apertura_2026,Victor Alfonso Caceres Hernandez,Mexico,36,132,10,3.67,0.28,2.64,24.1,130,505,28
-liga_mx_apertura_2026,Marco Antonio Ortiz Nava,Mexico,34,137,14,4.03,0.41,3.41,24.7,302,1386,84
-liga_mx_apertura_2026,Adonai Escobedo Gonzalez,Mexico,32,110,13,3.44,0.41,3.19,22.8,234,1013,76
-liga_mx_apertura_2026,César Ramos Palazuelos,Mexico,32,164,21,5.12,0.66,3.16,25.1,376,1645,95
+liga_mx_apertura_2026,Marco Antonio Ortiz Nava,Mexico,35,142,15,4.06,0.43,3.34,24.6,302,1386,84
+liga_mx_apertura_2026,Adonai Escobedo Gonzalez,Mexico,33,111,13,3.36,0.39,3.24,22.6,234,1013,76
+liga_mx_apertura_2026,César Ramos Palazuelos,Mexico,33,164,21,4.97,0.64,3.12,24.9,376,1645,95
 liga_mx_apertura_2026,Fernando Hernandez,Mexico,31,138,19,4.45,0.61,2.68,25.3,262,1266,83
 liga_mx_apertura_2026,Daniel Quintero Huitrón,Mexico,30,145,7,4.83,0.23,2.37,24.0,124,622,28
 liga_mx_apertura_2026,Ismael Rosario Lopez Penuelas,Mexico,28,148,10,5.29,0.36,2.93,23.2,92,488,25
@@ -27,3 +27,4 @@ liga_mx_apertura_2026,Fernando Guerrero Ramirez,Mexico,6,20,0,3.33,0.0,2.5,28.2,
 liga_mx_apertura_2026,Aldo Ballesteros Barba,Mexico,2,1,0,0.5,0.0,3.5,20.5,1,0,0
 liga_mx_apertura_2026,Erick Yair Miranda Galindo,Mexico,2,7,0,3.5,0.0,1.5,26.0,129,625,21
 liga_mx_apertura_2026,Oscar Macias,Mexico,2,12,1,6.0,0.5,4.5,32.0,179,746,41
+liga_mx_apertura_2026,Marco Antonio Bisguerra Mendiola,Mexico,1,6,1,6.0,1.0,2.0,40.0,1,6,1
