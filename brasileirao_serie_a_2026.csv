@@ -1,43 +1,45 @@
 ﻿league,name,country,matches,total_yellow_cards,total_red_cards,avg_yellow_per_match,avg_red_per_match,avg_goals_per_match,avg_fouls_per_match,career_games,career_yellow_cards,career_red_cards
 brasileirao_serie_a_2026,Davi de Oliveira Lacerda,Brazil,77,385,16,5.0,0.21,2.42,23.6,102,533,17
-brasileirao_serie_a_2026,Rodrigo Jose Pereira de Lima,Brazil,67,325,14,4.85,0.21,2.48,27.7,122,645,28
-brasileirao_serie_a_2026,Anderson Daronco,Brazil,66,312,22,4.73,0.33,2.44,26.5,417,1872,69
-brasileirao_serie_a_2026,Rafael Rodrigo Klein,Brazil,64,328,28,5.12,0.44,2.33,26.8,135,718,37
-brasileirao_serie_a_2026,Wilton Pereira Sampaio,Brazil,64,346,13,5.41,0.2,2.61,27.3,426,2170,58
+brasileirao_serie_a_2026,Rodrigo Jose Pereira de Lima,Brazil,70,341,16,4.87,0.23,2.49,27.5,122,645,28
+brasileirao_serie_a_2026,Anderson Daronco,Brazil,68,323,22,4.75,0.32,2.43,26.6,417,1872,69
+brasileirao_serie_a_2026,Wilton Pereira Sampaio,Brazil,67,362,13,5.4,0.19,2.58,27.3,426,2170,58
+brasileirao_serie_a_2026,Rafael Rodrigo Klein,Brazil,65,337,28,5.18,0.43,2.34,26.9,135,718,37
+brasileirao_serie_a_2026,Ramon Abatti Abel,Brazil,63,332,19,5.27,0.3,2.49,28.9,184,861,42
 brasileirao_serie_a_2026,Bruno Arleu de Araujo,Brazil,60,338,15,5.63,0.25,2.53,26.9,236,1296,36
-brasileirao_serie_a_2026,Ramon Abatti Abel,Brazil,60,317,19,5.28,0.32,2.53,28.8,184,861,42
 brasileirao_serie_a_2026,Raphael Claus,Brazil,60,253,18,4.22,0.3,2.6,23.3,436,1897,66
 brasileirao_serie_a_2026,Alex Gomes Stefano,Brazil,54,279,19,5.17,0.35,2.87,29.3,85,438,26
+brasileirao_serie_a_2026,Felipe Fernandes de Lima,Brazil,51,293,13,5.75,0.25,2.12,30.0,130,724,34
 brasileirao_serie_a_2026,Matheus Delgado Candançan,Brazil,51,195,19,3.82,0.37,2.76,24.6,104,470,24
-brasileirao_serie_a_2026,Felipe Fernandes de Lima,Brazil,50,283,13,5.66,0.26,2.14,30.0,130,724,34
 brasileirao_serie_a_2026,Flavio Rodrigues De Souza,Brazil,49,263,14,5.37,0.29,2.14,25.6,275,1302,44
-brasileirao_serie_a_2026,Paulo Cesar Zanovelli da Silva,Brazil,47,245,13,5.21,0.28,2.57,28.6,143,784,34
+brasileirao_serie_a_2026,Paulo Cesar Zanovelli da Silva,Brazil,48,247,13,5.15,0.27,2.52,28.5,143,784,34
+brasileirao_serie_a_2026,Savio Pereira Sampaio,Brazil,40,199,9,4.97,0.23,2.92,26.2,125,565,19
 brasileirao_serie_a_2026,Lucas Paulo Torezin,Brazil,39,199,15,5.1,0.38,3.05,26.6,70,395,15
-brasileirao_serie_a_2026,Savio Pereira Sampaio,Brazil,38,189,9,4.97,0.24,2.84,26.6,125,565,19
 brasileirao_serie_a_2026,Lucas Casagrande,Brazil,37,167,4,4.51,0.11,2.38,27.4,56,250,10
-brasileirao_serie_a_2026,Braulio Da Silva Machado,Brazil,31,175,14,5.65,0.45,2.26,23.8,239,1395,50
+brasileirao_serie_a_2026,Braulio Da Silva Machado,Brazil,34,189,15,5.56,0.44,2.21,23.8,241,1409,50
 brasileirao_serie_a_2026,Wagner do Nascimento Magalhaes,Brazil,24,110,3,4.58,0.12,2.75,27.5,243,1323,29
 brasileirao_serie_a_2026,Joao Vitor Gobi,Brazil,22,103,9,4.68,0.41,2.64,27.3,70,327,17
 brasileirao_serie_a_2026,Jonathan Benkenstein Pinheiro,Brazil,22,74,3,3.36,0.14,2.32,26.4,63,237,13
 brasileirao_serie_a_2026,Edina Alves Batista,Brazil,21,101,7,4.81,0.33,2.52,23.4,118,513,13
 brasileirao_serie_a_2026,Fernando Antonio Mendes de Salles Nascimento Filho,Brazil,20,97,9,4.85,0.45,2.65,28.3,50,264,14
+brasileirao_serie_a_2026,Marcelo de Lima Henrique,Brazil,19,87,8,4.58,0.42,3.47,25.2,253,1148,50
 brasileirao_serie_a_2026,Gustavo Ervino Bauermann,Brazil,18,104,4,5.78,0.22,2.61,25.6,49,289,4
-brasileirao_serie_a_2026,Marcelo de Lima Henrique,Brazil,17,80,7,4.71,0.41,3.41,25.2,248,1121,48
 brasileirao_serie_a_2026,Bruno Pereira Vasconcelos,Brazil,13,76,2,5.85,0.15,2.62,24.5,54,292,9
 brasileirao_serie_a_2026,Jefferson Ferreira de Moraes,Brazil,10,51,9,5.1,0.9,3.1,24.8,73,384,25
 brasileirao_serie_a_2026,Luiz Flávio de Oliveira,Brazil,10,62,3,6.2,0.3,1.9,21.9,213,1070,40
 brasileirao_serie_a_2026,Andre Luis Skettino Policarpo Bento,Brazil,7,40,4,5.71,0.57,2.86,30.3,23,130,6
-brasileirao_serie_a_2026,Caio Max Augusto Vieira,Brazil,5,21,2,4.2,0.4,2.8,25.2,99,489,10
+brasileirao_serie_a_2026,Caio Max Augusto Vieira,Brazil,6,25,3,4.17,0.5,2.83,23.8,99,489,10
+brasileirao_serie_a_2026,Denis da Silva Ribeiro Serafim,Brazil,5,33,3,6.6,0.6,1.8,23.0,60,346,9
 brasileirao_serie_a_2026,Maguielson Lima Barbosa,Brazil,5,38,3,7.6,0.6,2.8,28.0,52,299,14
 brasileirao_serie_a_2026,Yuri Elino Ferreira Da Cruz,Brazil,5,31,2,6.2,0.4,1.8,31.2,71,398,13
-brasileirao_serie_a_2026,Denis da Silva Ribeiro Serafim,Brazil,4,28,1,7.0,0.25,1.5,24.0,60,346,9
+brasileirao_serie_a_2026,Andre Luiz Skettino Policarpo Bento,Brazil,4,27,4,6.75,1.0,2.5,31.2,53,329,11
 brasileirao_serie_a_2026,Paulo Belence Alves Dos Prazeres Filho,Brazil,4,20,2,5.0,0.5,3.5,23.2,31,160,9
-brasileirao_serie_a_2026,Andre Luiz Skettino Policarpo Bento,Brazil,3,22,3,7.33,1.0,2.0,32.0,53,329,11
 brasileirao_serie_a_2026,Daiane Caroline Muniz Dos Santos,Brazil,3,11,0,3.67,0.0,5.0,23.0,25,101,2
 brasileirao_serie_a_2026,Bruno Mota Correia,Brazil,2,8,1,4.0,0.5,2.5,26.5,49,291,11
 brasileirao_serie_a_2026,Charly Wendy Straub Deretti,Brazil,2,5,0,2.5,0.0,2.0,24.0,13,43,2
+brasileirao_serie_a_2026,Dyorgines Jose Padovani de Andrade,Brazil,2,11,0,5.5,0.0,1.5,25.5,55,331,10
 brasileirao_serie_a_2026,Fabio Augusto Santos Sa Junior,Brazil,2,9,0,4.5,0.0,3.0,20.5,27,165,3
 brasileirao_serie_a_2026,Kleber Ariel Goncalves da Silva,Brazil,2,10,2,5.0,1.0,1.5,22.5,15,83,3
+brasileirao_serie_a_2026,Leandro Pedro Vuaden,Brazil,2,12,0,6.0,0.0,2.5,23.5,135,582,22
 brasileirao_serie_a_2026,Lucas Canetto Bellote,Brazil,2,12,0,6.0,0.0,2.5,24.0,29,152,5
 brasileirao_serie_a_2026,Afro Rocha De Carvalho Filho,Brazil,1,7,0,7.0,0.0,1.0,43.0,35,182,3
 brasileirao_serie_a_2026,Anderson Ribeiro Goncalves,Brazil,1,8,0,8.0,0.0,1.0,33.0,6,46,1
@@ -45,7 +47,6 @@ brasileirao_serie_a_2026,Arthur Gomes Rabelo,Brazil,1,6,1,6.0,1.0,6.0,32.0,33,20
 brasileirao_serie_a_2026,David Lacerda,,1,5,0,5.0,0.0,3.0,17.0,1,5,0
 brasileirao_serie_a_2026,Eduardo Senna,,1,3,2,3.0,2.0,2.0,20.0,1,3,2
 brasileirao_serie_a_2026,Emerson Ricardo de Almeida Andrade,Brazil,1,9,2,9.0,2.0,3.0,24.0,28,192,14
-brasileirao_serie_a_2026,Leandro Pedro Vuaden,Brazil,1,5,0,5.0,0.0,3.0,24.0,135,582,22
 brasileirao_serie_a_2026,Luciano da Silva Miranda Filho,Brazil,1,8,3,8.0,3.0,2.0,30.0,19,114,6
 brasileirao_serie_a_2026,Murilo Ugolini Klein,Brazil,1,2,0,2.0,0.0,3.0,22.0,4,15,0
 brasileirao_serie_a_2026,Tiago Gomes da Silva,Brazil,1,1,0,1.0,0.0,3.0,23.0,1,1,0
